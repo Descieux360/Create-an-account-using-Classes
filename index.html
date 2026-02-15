@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <form id="form" novalidate>
+    <h2>Create Account</h2>
+
+    <div class="field" id="usernameContainer">
+      <label>Username</label>
+      <input type="text" id="username" name="username" />
+    </div>
+
+    <div class="field" id="passwordContainer">
+      <label>Password</label>
+      <input type="password" id="password" />
+    </div>
+
+    <div class="field" id="confirmPasswordContainer">
+      <label>Confirm Password</label>
+      <input type="password" id="confirmPassword" />
+    </div>
+
+    <div class="field" id="ageContainer">
+      <label>Age</label>
+      <input type="text" id="age" />
+    </div>
+
+    <div class="field checkbox-field" id="termsContainer">
+      <input type="checkbox" id="terms" />
+      <label for="terms">I agree to the Terms & Conditions</label>
+    </div>
+
+    <button type="submit">Create Account</button>
+
+    <div id="success" class="hidden">
+      <p>🎉 Account successfully created</p>
+      <div class="loading"></div>
+    </div>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
